@@ -509,47 +509,47 @@ tmp-id,30367,Lead 203,Pb-203,Extension
 tmp-id,30368,Sodium 24,Na-24,Extension
 tmp-id,30369,Ruthenium 107,Ru-107,Extension
 tmp-id,30370,Uranium 239,U-239,Extension
-tmp-id,30371,Iodine 120,I-120, 
-tmp-id,30372,Iodine 120 aerosol,I-120a, 
-tmp-id,30373,Iodine 120 elementary gaseous,I-120g, 
-tmp-id,30374,Iodine 120 organic bounded,I-120o, 
-tmp-id,30375,Iodine 121,I-121, 
-tmp-id,30376,Iodine 121 aerosol,I-121a, 
-tmp-id,30377,Iodine 121 elementary gaseous,I-121g, 
-tmp-id,30378,Iodine 121 organic bounded,I-121o, 
-tmp-id,30379,Iodine 122,I-122, 
-tmp-id,30380,Iodine 122 aerosol,I-122a, 
-tmp-id,30381,Iodine 122 elementary gaseous,I-122g, 
-tmp-id,30382,Iodine 122 organic bounded,I-122o, 
-tmp-id,30383,Iodine 123 aerosol,I-123a, 
-tmp-id,30384,Iodine 123 elementary gaseous,I-123g, 
-tmp-id,30385,Iodine 123 organic bounded,I-123o, 
-tmp-id,30386,Iodine 124 aerosol,I-124a, 
-tmp-id,30387,Iodine 124 elementary gaseous,I-124g, 
-tmp-id,30388,Iodine 124 organic bounded,I-124o, 
-tmp-id,30389,Iodine 125 aerosol,I-125a, 
-tmp-id,30390,Iodine 125 elementary gaseous,I-125g, 
-tmp-id,30391,Iodine 125 organic bounded,I-125o, 
-tmp-id,30392,Iodine 126 aerosol,I-126a, 
-tmp-id,30393,Iodine 126 elementary gaseous,I-126g, 
-tmp-id,30394,Iodine 126 organic bounded,I-126o, 
-tmp-id,30395,Iodine 129 aerosol,I-129a, 
-tmp-id,30396,Iodine 130,I-130, 
-tmp-id,30397,Iodine 130 metastable,I-130m, 
-tmp-id,30398,Iodine 130 metastable aerosol,I-130ma, 
-tmp-id,30399,Iodine 130 metastable elementary gaseous,I-130mg, 
-tmp-id,30400,Iodine 130 metastable organic bounded,I-130mo, 
-tmp-id,30401,Iodine 132 metastable aerosol,I-132ma, 
-tmp-id,30402,Iodine 132 metastable elementary gaseous,I-132mg, 
-tmp-id,30403,Iodine 132 metastable organic bounded,I-132mo, 
-tmp-id,30404,Iodine 133 metastable,I-133m, 
-tmp-id,30405,Iodine 133 metastable aerosol,I-133ma, 
-tmp-id,30406,Iodine 133 metastable elementary gaseous,I-133mg, 
-tmp-id,30407,Iodine 133 metastable organic bounded,I-133mo, 
-tmp-id,30408,Iodine 134 aerosol,I-134a, 
-tmp-id,30409,Iodine 134 metastable aerosol,I-134ma, 
-tmp-id,30410,Iodine 134 metastable elementary gaseous,I-134mg, 
-tmp-id,30411,Iodine 134 metastable organic bounded,I-134mo, 
+tmp-id,30371,Iodine 120,I-120,Operational
+tmp-id,30372,Iodine 120 aerosol,I-120a,Operational
+tmp-id,30373,Iodine 120 elementary gaseous,I-120g,Operational
+tmp-id,30374,Iodine 120 organic bounded,I-120o,Operational
+tmp-id,30375,Iodine 121,I-121,Operational
+tmp-id,30376,Iodine 121 aerosol,I-121a,Operational
+tmp-id,30377,Iodine 121 elementary gaseous,I-121g,Operational
+tmp-id,30378,Iodine 121 organic bounded,I-121o,Operational
+tmp-id,30379,Iodine 122,I-122,Operational
+tmp-id,30380,Iodine 122 aerosol,I-122a,Operational
+tmp-id,30381,Iodine 122 elementary gaseous,I-122g,Operational
+tmp-id,30382,Iodine 122 organic bounded,I-122o,Operational
+tmp-id,30383,Iodine 123 aerosol,I-123a,Operational
+tmp-id,30384,Iodine 123 elementary gaseous,I-123g,Operational
+tmp-id,30385,Iodine 123 organic bounded,I-123o,Operational
+tmp-id,30386,Iodine 124 aerosol,I-124a,Operational
+tmp-id,30387,Iodine 124 elementary gaseous,I-124g,Operational
+tmp-id,30388,Iodine 124 organic bounded,I-124o,Operational
+tmp-id,30389,Iodine 125 aerosol,I-125a,Operational
+tmp-id,30390,Iodine 125 elementary gaseous,I-125g,Operational
+tmp-id,30391,Iodine 125 organic bounded,I-125o,Operational
+tmp-id,30392,Iodine 126 aerosol,I-126a,Operational
+tmp-id,30393,Iodine 126 elementary gaseous,I-126g,Operational
+tmp-id,30394,Iodine 126 organic bounded,I-126o,Operational
+tmp-id,30395,Iodine 129 aerosol,I-129a,Operational
+tmp-id,30396,Iodine 130,I-130,Operational
+tmp-id,30397,Iodine 130 metastable,I-130m,Operational
+tmp-id,30398,Iodine 130 metastable aerosol,I-130ma,Operational
+tmp-id,30399,Iodine 130 metastable elementary gaseous,I-130mg,Operational
+tmp-id,30400,Iodine 130 metastable organic bounded,I-130mo,Operational
+tmp-id,30401,Iodine 132 metastable aerosol,I-132ma,Operational
+tmp-id,30402,Iodine 132 metastable elementary gaseous,I-132mg,Operational
+tmp-id,30403,Iodine 132 metastable organic bounded,I-132mo,Operational
+tmp-id,30404,Iodine 133 metastable,I-133m,Operational
+tmp-id,30405,Iodine 133 metastable aerosol,I-133ma,Operational
+tmp-id,30406,Iodine 133 metastable elementary gaseous,I-133mg,Operational
+tmp-id,30407,Iodine 133 metastable organic bounded,I-133mo,Operational
+tmp-id,30408,Iodine 134 aerosol,I-134a,Operational
+tmp-id,30409,Iodine 134 metastable aerosol,I-134ma,Operational
+tmp-id,30410,Iodine 134 metastable elementary gaseous,I-134mg,Operational
+tmp-id,30411,Iodine 134 metastable organic bounded,I-134mo,Operational
 tmp-id,30412-39999,Reserved,,Operational
 tmp-id,40000,Singlet sigma oxygen (dioxygen (sigma singlet)),O2(1&Sigma;+g),Operational
 tmp-id,40001,Singlet delta oxygen (dioxygen (delta singlet)),O2(1&Delta;g),Operational
