@@ -504,11 +504,11 @@ tmp-id,30362,Yttrium 93 metastable,Y-93m,Operational
 tmp-id,30363,Yttrium 94,Y-94,Operational
 tmp-id,30364,Yttrium 95,Y-95,Operational
 tmp-id,30365,Zirconium 96,Zr-96,Operational
-tmp-id,30366,Indium 117,In-117,Extension
-tmp-id,30367,Lead 203,Pb-203,Extension
-tmp-id,30368,Sodium 24,Na-24,Extension
-tmp-id,30369,Ruthenium 107,Ru-107,Extension
-tmp-id,30370,Uranium 239,U-239,Extension
+tmp-id,30366,Indium 117,In-117,Operational
+tmp-id,30367,Lead 203,Pb-203,Operational
+tmp-id,30368,Sodium 24,Na-24,Operational
+tmp-id,30369,Ruthenium 107,Ru-107,Operational
+tmp-id,30370,Uranium 239,U-239,Operational
 tmp-id,30371,Iodine 120,I-120,Operational
 tmp-id,30372,Iodine 120 aerosol,I-120a,Operational
 tmp-id,30373,Iodine 120 elementary gaseous,I-120g,Operational
