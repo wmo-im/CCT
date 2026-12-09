@@ -1,14 +1,14 @@
 ID,CodeFigure,UnitType,Meaning,conventional,IA5-ASCII,ITA2,SIDefinition,Note,NoteID,Status
-tmp-id,001,Base SI units,metre,m,m,M,,(see Note 1),19,Operational
+tmp-id,001,Base SI units,metre,m,m,M,,(see Note 1),C19,Operational
 tmp-id,002,Base SI units,kilogram,kg,kg,KG,,,,Operational
 tmp-id,003,Base SI units,second,s,s,S,,,,Operational
 tmp-id,004,Base SI units,ampere,A,A,A,,,,Operational
 tmp-id,005,Base SI units,kelvin,K,K,K,,,,Operational
 tmp-id,006,Base SI units,mole,mol,mol,MOL,,,,Operational
 tmp-id,007,Base SI units,candela,cd,cd,CD,,,,Operational
-tmp-id,021,Derived SI units with special names,radian,rad,rad,RAD,,(see Note 1),19,Operational
+tmp-id,021,Derived SI units with special names,radian,rad,rad,RAD,,(see Note 1),C19,Operational
 tmp-id,022,Derived SI units with special names,steradian,sr,sr,SR,,,,Operational
-tmp-id,030,Derived SI units with special names,hertz,Hz,Hz,HZ,s-^1,(see Note 1),19,Operational
+tmp-id,030,Derived SI units with special names,hertz,Hz,Hz,HZ,s-^1,(see Note 1),C19,Operational
 tmp-id,031,Derived SI units with special names,newton,N,N,N,kg m s^-2,,,Operational
 tmp-id,032,Derived SI units with special names,pascal,Pa,Pa,PAL,kg m^-1 s^-2,,,Operational
 tmp-id,033,Derived SI units with special names,joule,J,J,J,kg m^2 s^-2,,,Operational
@@ -27,20 +27,20 @@ tmp-id,071,Derived SI units with special names,lux,lx,lx,LX,cd sr m^-2,,,Operati
 tmp-id,080,Derived SI units with special names,becquerel,Bq,Bq,BQ,s^-1,,,Operational
 tmp-id,081,Derived SI units with special names,gray,Gy,Gy,GY,m^2 s^-2,,,Operational
 tmp-id,082,Derived SI units with special names,sievert,Sv,Sv,SV,m^2 s^-2,,,Operational
-tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),˚,deg,DEG,,(see Note 4),10,Operational
-tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),',',MNT,,(see Note 10),27,Operational
-tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),"""","""",SEC,,(see Note 10),27,Operational
+tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),˚,deg,DEG,,(see Note 4),C10,Operational
+tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),',',MNT,,(see Note 10),C27,Operational
+tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),"""","""",SEC,,(see Note 10),C27,Operational
 tmp-id,120,"Other, non-SI, units recognized by CGPM",litre,l or L,l or L,L,,,,Operational
 tmp-id,130,"Other, non-SI, units recognized by CGPM",minute (time),min,min,MIN,,,,Operational
 tmp-id,131,"Other, non-SI, units recognized by CGPM",hour,h,h,HR,,,,Operational
 tmp-id,132,"Other, non-SI, units recognized by CGPM",day,d,d,D,,,,Operational
 tmp-id,150,"Other, non-SI, units recognized by CGPM",tonne,t,t,TNE,,,,Operational
 tmp-id,160,"Other, non-SI, units recognized by CGPM",electron volt,eV,eV,EV,,,,Operational
-tmp-id,161,"Other, non-SI, units recognized by CGPM",atomic mass unit,u,u,U,,(see Note 11),28,Operational
+tmp-id,161,"Other, non-SI, units recognized by CGPM",atomic mass unit,u,u,U,,(see Note 11),C28,Operational
 tmp-id,170,"Other, non-SI, units recognized by CGPM",astronomic unit,AU,AU,ASU,,,,Operational
-tmp-id,210,"Other, non-SI, units recognized by CGPM",decibel,dB,dB,DB,,(see Note 6),17,Operational
+tmp-id,210,"Other, non-SI, units recognized by CGPM",decibel,dB,dB,DB,,(see Note 6),C17,Operational
 tmp-id,220,"Other, non-SI, units recognized by CGPM",hectare,ha,ha,HAR,,,,Operational
-tmp-id,171,Other units,parsec,pc,pc,PRS,,(see Note 7),21,Operational
+tmp-id,171,Other units,parsec,pc,pc,PRS,,(see Note 7),C21,Operational
 tmp-id,200,Other units,nautical mile, ,,,,,,Operational
 tmp-id,201,Other units,knot,kt,kt,KT,,,,Operational
 tmp-id,230,Other units,week, ,,,,,,Operational
@@ -50,10 +50,10 @@ tmp-id,301,Other units,parts per thousand,‰,0/00,PERTHOU,,,,Operational
 tmp-id,310,Other units,eighths of cloud,okta,okta,OKTA,,,,Operational
 tmp-id,320,Other units,degrees true,˚,deg,DEG,,,,Operational
 tmp-id,321,Other units,degrees per second,degree/s,deg/s,DEG/S,,,,Operational
-tmp-id,350,Other units,degrees Celsius,˚C,C,C,,(see Note 8),13,Operational
+tmp-id,350,Other units,degrees Celsius,˚C,C,C,,(see Note 8),C13,Operational
 tmp-id,351,Other units,degrees Celsius per metre,˚C/m,C/m,C/M,,,,Operational
 tmp-id,352,Other units,degrees Celsius per 100 metres,˚C/100 m,C/100 m,C/100 M,,,,Operational
-tmp-id,360,Other units,Dobson Unit,DU,DU,DU,,(see Note 9),4,Operational
+tmp-id,360,Other units,Dobson Unit,DU,DU,DU,,(see Note 9),C4,Operational
 tmp-id,430,Other units,month,mon,mon,MON,,,,Operational
 tmp-id,441,Other units,per second (same as hertz),s^-1,/s,/S,,,,Operational
 tmp-id,442,Other units,per second squared,s^-2,s-2,,,,,Operational
@@ -133,8 +133,8 @@ tmp-id,815,Other units,watts per cubic metre per steradian,W m^-3 sr^-1,W m-3 sr
 tmp-id,820,Other units,siemens per metre,S m^-1,S/m,,,,,Operational
 tmp-id,825,Other units,square degrees,degrees^2,deg2,,,,,Operational
 tmp-id,830,Other units,becquerel seconds per cubic metre,Bq s m^-3,Bq s m-3,,,,,Operational
-tmp-id,835,Other units,decibels per metre,dB m^-1,dB/m,,,(see Note 6),17,Operational
-tmp-id,836,Other units,decibels per degree,dB degree^-1,dB/deg,,,(see Note 6),17,Operational
+tmp-id,835,Other units,decibels per metre,dB m^-1,dB/m,,,(see Note 6),C17,Operational
+tmp-id,836,Other units,decibels per degree,dB degree^-1,dB/deg,,,(see Note 6),C17,Operational
 tmp-id,841,Other units,pH unit,pH unit,pH unit,,,,,Operational
 tmp-id,842,Other units,N units,N units,N units,,,,,Operational
 tmp-id,843,Other units,Nephelometric turbidity units,NTU,,,,,,Operational
@@ -160,7 +160,7 @@ tmp-id,862,Other units,metres per second per kelvin,m s^-1 K^-1,m s-1 K-1,,,,,
 tmp-id,863,Other units,moles per square centimetre,mol cm^-2,mol cm-2,,,,,
 tmp-id,864,Other units,kilograms per litre,kg l^-1,kg l-1,,,,,
 tmp-id,865,Other units,milligrams per cubic metre,mg m^-3,mg m-3,,,,,
-tmp-id,na1,SI unit prefixes,yotta,Y,Y,Y,,"(see Notes 1, 3 and 4)","19,10",
+tmp-id,na1,SI unit prefixes,yotta,Y,Y,Y,,"(see Notes 1, 3 and 4)","C19,C10",
 tmp-id,na2,SI unit prefixes,zetta,Z,Z,Z,,,,
 tmp-id,na3,SI unit prefixes,exa,E,E,E,,,,
 tmp-id,na4,SI unit prefixes,peta,P,P,PE,,,,
