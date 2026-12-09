@@ -9,7 +9,7 @@
     <ITA2>M</ITA2>
     <SIDefinition/>
     <Note>(see Note 1)</Note>
-    <NoteID>19</NoteID>
+    <NoteID>C19</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -93,7 +93,7 @@
     <ITA2>RAD</ITA2>
     <SIDefinition/>
     <Note>(see Note 1)</Note>
-    <NoteID>19</NoteID>
+    <NoteID>C19</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -117,7 +117,7 @@
     <ITA2>HZ</ITA2>
     <SIDefinition>s-^1</SIDefinition>
     <Note>(see Note 1)</Note>
-    <NoteID>19</NoteID>
+    <NoteID>C19</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -345,7 +345,7 @@
     <ITA2>DEG</ITA2>
     <SIDefinition/>
     <Note>(see Note 4)</Note>
-    <NoteID>10</NoteID>
+    <NoteID>C10</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -357,7 +357,7 @@
     <ITA2>MNT</ITA2>
     <SIDefinition/>
     <Note>(see Note 10)</Note>
-    <NoteID>27</NoteID>
+    <NoteID>C27</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -369,7 +369,7 @@
     <ITA2>SEC</ITA2>
     <SIDefinition/>
     <Note>(see Note 10)</Note>
-    <NoteID>27</NoteID>
+    <NoteID>C27</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -453,7 +453,7 @@
     <ITA2>U</ITA2>
     <SIDefinition/>
     <Note>(see Note 11)</Note>
-    <NoteID>28</NoteID>
+    <NoteID>C28</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -477,7 +477,7 @@
     <ITA2>DB</ITA2>
     <SIDefinition/>
     <Note>(see Note 6)</Note>
-    <NoteID>17</NoteID>
+    <NoteID>C17</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -501,7 +501,7 @@
     <ITA2>PRS</ITA2>
     <SIDefinition/>
     <Note>(see Note 7)</Note>
-    <NoteID>21</NoteID>
+    <NoteID>C21</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -621,7 +621,7 @@
     <ITA2>C</ITA2>
     <SIDefinition/>
     <Note>(see Note 8)</Note>
-    <NoteID>13</NoteID>
+    <NoteID>C13</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -657,7 +657,7 @@
     <ITA2>DU</ITA2>
     <SIDefinition/>
     <Note>(see Note 9)</Note>
-    <NoteID>4</NoteID>
+    <NoteID>C4</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -1617,7 +1617,7 @@
     <ITA2/>
     <SIDefinition/>
     <Note>(see Note 6)</Note>
-    <NoteID>17</NoteID>
+    <NoteID>C17</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -1629,7 +1629,7 @@
     <ITA2/>
     <SIDefinition/>
     <Note>(see Note 6)</Note>
-    <NoteID>17</NoteID>
+    <NoteID>C17</NoteID>
     <Status>Operational</Status>
   </C06>
   <C06>
@@ -1941,7 +1941,7 @@
     <ITA2>Y</ITA2>
     <SIDefinition/>
     <Note>(see Notes 1, 3 and 4)</Note>
-    <NoteID>19,10</NoteID>
+    <NoteID>C19,C10</NoteID>
     <Status/>
   </C06>
   <C06>
