@@ -52,22 +52,22 @@ tmp-id,320,Other units,degrees true,°,deg,DEG,,,,Operational
 tmp-id,321,Other units,degrees per second,degree/s,deg/s,DEG/S,,,,Operational
 tmp-id,350,Other units,degrees Celsius,°C,C,C,,(see Note 8),13,Operational
 tmp-id,351,Other units,degrees Celsius per metre,°C/m,C/m,C/M,,,,Operational
-tmp-id,352,Other units,degrees Celsius per 100 metres,°C/100 m,C/100 m,C/100 M,,,,Operational
+tmp-id,352,Other units,degrees Celsius per 100 metres,°C/(100 m),C/(100 m),C/100 M,,,,Operational
 tmp-id,360,Other units,Dobson Unit,DU,DU,DU,,(see Note 9),4,Operational
 tmp-id,430,Other units,month,mon,mon,MON,,,,Operational
 tmp-id,441,Other units,per second (same as hertz),s^-1,/s,/S,,,,Operational
 tmp-id,442,Other units,per second squared,s^-2,s-2,,,,,Operational
-tmp-id,501,Other units,knots per 1000 metres,kt/1000 m,kt/km,KT/KM,,,,Operational
+tmp-id,501,Other units,knots per 1000 metres,kt/(1000 m),kt/km,KT/KM,,,,Operational
 tmp-id,510,Other units,foot,ft,ft,FT,,,,Operational
 tmp-id,511,Other units,inch,in,in,IN,,,,
 tmp-id,520,Other units,decipascals per second (microbar per second),dPa s^-1,dPa/s,DPAL/S,,,,Operational
 tmp-id,521,Other units,centibars per second,cbar s^-1,cbar/s,CB/S,,,,Operational
-tmp-id,522,Other units,centibars per 12 hours,cbar/12 h,cbar/12 h,CB/12 HR,,,,Operational
+tmp-id,522,Other units,centibars per 12 hours,cbar/(12 h),cbar/(12 h),CB/12 HR,,,,Operational
 tmp-id,523,Other units,dekapascal,daPa,daPa,DAPAL,,,,Operational
 tmp-id,530,Other units,hectopascal,hPa,hPa,HPAL,,,,Operational
 tmp-id,531,Other units,hectopascals per second,hPa s^-1,hPa/s,HPAL/S,,,,Operational
 tmp-id,532,Other units,hectopascals per hour,hPa h^-1,hPa/h,HPAL/HR,,,,Operational
-tmp-id,533,Other units,hectopascals per 3 hours,hPa/3 h,hPa/3 h,HPAL/3 HR,,,,Operational
+tmp-id,533,Other units,hectopascals per 3 hours,hPa/(3 h),hPa/(3 h),HPAL/3 HR,,,,Operational
 tmp-id,535,Other units,nanobar = hPa 10^-6,nbar,nbar,NBAR,,,,Operational
 tmp-id,620,Other units,grams per kilogram,g kg^-1,g/kg,G/KG,,,,Operational
 tmp-id,621,Other units,grams per kilogram per second,g kg^-1 s^-1,g kg-1 s-1,,,,,Operational
@@ -86,7 +86,7 @@ tmp-id,717,Other units,centimetres per hour,cm h^-1,cm/h,CM/HR,,,,Operational
 tmp-id,720,Other units,decimetre,dm,dm,DM,,,,Operational
 tmp-id,731,Other units,metres per second,m s^-1,m/s,M/S,,,,Operational
 tmp-id,732,Other units,metres per second per metre,m s^-1/m,m s-1/m,,,,,Operational
-tmp-id,733,Other units,metres per second per 1000 metres,m s^-1/1000 m,m s-1/km,,,,,Operational
+tmp-id,733,Other units,metres per second per 1000 metres,m s^-1/(1000 m),m s-1/km,,,,,Operational
 tmp-id,734,Other units,square metres,m^2,m2,M2,,,,Operational
 tmp-id,735,Other units,square metres per second,m^2 s^-1,m2/s,M2/S,,,,Operational
 tmp-id,740,Other units,kilometre,km,km,KM,,,,Operational
@@ -106,7 +106,7 @@ tmp-id,765,Other units,cubic metres,m^3,m3,,,,,Operational
 tmp-id,766,Other units,cubic metres per second,m^3 s^-1,m3/s,,,,,Operational
 tmp-id,767,Other units,cubic metres per cubic metre,m^3 m^-3,m3 m-3,,,,,Operational
 tmp-id,768,Other units,metres to the fourth power,m^4,m4,,,,,Operational
-tmp-id,769,Other units,metres to the two thirds power per second,m^2/3 s^-1,m2/3 s-1,,,,,Operational
+tmp-id,769,Other units,metres to the two thirds power per second,m^(2/3) s^-1,m(2/3) s-1,,,,,Operational
 tmp-id,772,Other units,logarithm per metre,log (m^-1),log (m-1),,,,,Operational
 tmp-id,773,Other units,logarithm per square metre,log (m^-2),log (m-2),,,,,Operational
 tmp-id,775,Other units,kilograms per metre,kg m^-1,kg/m,,,,,Operational
