@@ -16,20 +16,20 @@ tmp-id,034,Derived SI units with special names,watt,W,W,W,kg m^2 s^-3,,,Operatio
 tmp-id,035,Derived SI units with special names,coulomb,C,C,C,A s,,,Operational
 tmp-id,036,Derived SI units with special names,volt,V,V,V,kg m^2 s^-3 A^-1,,,Operational
 tmp-id,037,Derived SI units with special names,farad,F,F,F,kg^-1 m^-2 s^4 A^2,,,Operational
-tmp-id,038,Derived SI units with special names,ohm,Ω,Ohm,OHM,kg m^2 s^-3 A^-2,,,Operational
+tmp-id,038,Derived SI units with special names,ohm,Ω,Ohm,OHM,kg m^2 s^-3 A^-2,,,Operational
 tmp-id,039,Derived SI units with special names,siemens,S,S,SIE,kg^-1 m^-2 s^3 A^2,,,Operational
 tmp-id,040,Derived SI units with special names,weber,Wb,Wb,WB,kg m^2 s^-2 A^-1,,,Operational
 tmp-id,041,Derived SI units with special names,tesla,T,T,T,kg s^-2 A^-1,,,Operational
 tmp-id,042,Derived SI units with special names,henry,H,H,H,kg m^2 s^-2 A^-2,,,Operational
-tmp-id,060,Derived SI units with special names,degree Celsius,˚C,Cel,CEL,K+273.15,,,Operational
+tmp-id,060,Derived SI units with special names,degree Celsius,°C,Cel,CEL,K+273.15,,,Operational
 tmp-id,070,Derived SI units with special names,lumen,lm,lm,LM,cd sr,,,Operational
 tmp-id,071,Derived SI units with special names,lux,lx,lx,LX,cd sr m^-2,,,Operational
 tmp-id,080,Derived SI units with special names,becquerel,Bq,Bq,BQ,s^-1,,,Operational
 tmp-id,081,Derived SI units with special names,gray,Gy,Gy,GY,m^2 s^-2,,,Operational
 tmp-id,082,Derived SI units with special names,sievert,Sv,Sv,SV,m^2 s^-2,,,Operational
-tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),˚,deg,DEG,,(see Note 4),10,Operational
-tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),',',MNT,,(see Note 10),27,Operational
-tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),"""","""",SEC,,(see Note 10),27,Operational
+tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),°,deg,DEG,,(see Note 4),10,Operational
+tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),′,',MNT,,(see Note 10),27,Operational
+tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),″,"""",SEC,,(see Note 10),27,Operational
 tmp-id,120,"Other, non-SI, units recognized by CGPM",litre,l or L,l or L,L,,,,Operational
 tmp-id,130,"Other, non-SI, units recognized by CGPM",minute (time),min,min,MIN,,,,Operational
 tmp-id,131,"Other, non-SI, units recognized by CGPM",hour,h,h,HR,,,,Operational
@@ -48,11 +48,11 @@ tmp-id,231,Other units,year,a,a,A,,,,Operational
 tmp-id,300,Other units,per cent,%,%,PERCENT,,,,Operational
 tmp-id,301,Other units,parts per thousand,‰,0/00,PERTHOU,,,,Operational
 tmp-id,310,Other units,eighths of cloud,okta,okta,OKTA,,,,Operational
-tmp-id,320,Other units,degrees true,˚,deg,DEG,,,,Operational
+tmp-id,320,Other units,degrees true,°,deg,DEG,,,,Operational
 tmp-id,321,Other units,degrees per second,degree/s,deg/s,DEG/S,,,,Operational
-tmp-id,350,Other units,degrees Celsius,˚C,C,C,,(see Note 8),13,Operational
-tmp-id,351,Other units,degrees Celsius per metre,˚C/m,C/m,C/M,,,,Operational
-tmp-id,352,Other units,degrees Celsius per 100 metres,˚C/100 m,C/100 m,C/100 M,,,,Operational
+tmp-id,350,Other units,degrees Celsius,°C,C,C,,(see Note 8),13,Operational
+tmp-id,351,Other units,degrees Celsius per metre,°C/m,C/m,C/M,,,,Operational
+tmp-id,352,Other units,degrees Celsius per 100 metres,°C/100 m,C/100 m,C/100 M,,,,Operational
 tmp-id,360,Other units,Dobson Unit,DU,DU,DU,,(see Note 9),4,Operational
 tmp-id,430,Other units,month,mon,mon,MON,,,,Operational
 tmp-id,441,Other units,per second (same as hertz),s^-1,/s,/S,,,,Operational
@@ -145,7 +145,7 @@ tmp-id,847,Other units,logarithm square metre per square metre,log(m^2 m^-2),log
 tmp-id,848,Other units,logarithm cubic metre per square metre,log(m^3 m^-2),log(m3 m-2),,,,,
 tmp-id,849,Other units,kilograms per square metre per hour,kg m^-2 h^-1,kg m-2 h-1,,,,,
 tmp-id,850,Other units,kelvin per kelvin,K K^-1,K K-1,,,,,
-tmp-id,851,Other units,watts per square metre per steradian per micrometre,W m^-2 sr^-1 um^-1,W m-2 sr-1 um-1,,,,,
+tmp-id,851,Other units,watts per square metre per steradian per micrometre,W m^-2 sr^-1 μm^-1,W m-2 sr-1 um-1,,,,,
 tmp-id,852,Other units,candela per square metre,cd m^-2,cd m-2,,,,,
 tmp-id,853,Other units,logarithm per cubic metre,log(m^-3),log(m-3),,,,,
 tmp-id,854,Other units,per square metre,m^-2,m-2,,,,,
@@ -153,7 +153,7 @@ tmp-id,855,Other units,per metre per steradian,m^-1 sr^-1,m-1 sr-1,,,,,
 tmp-id,856,Other units,volts per metre,V m^-1,V m-1,,,,,
 tmp-id,857,Other units,per hour,h^-1,h-1,,,,,
 tmp-id,858,Other units,square metre seconds per radian,m^2 s rad^-1,m2 s rad-1,,,,,
-tmp-id,859,Other units,micromoles per kilogram,umol kg^-1,umol kg-1,,,,,
+tmp-id,859,Other units,micromoles per kilogram,μmol kg^-1,umol kg-1,,,,,
 tmp-id,860,Other units,nanosieverts per hour,nSv h^-1,nSv h-1,,,,,
 tmp-id,861,Other units,metres per second per pascal,m s^-1 Pa^-1,m s-1 Pa-1,,,,,
 tmp-id,862,Other units,metres per second per kelvin,m s^-1 K^-1,m s-1 K-1,,,,,
@@ -173,7 +173,7 @@ tmp-id,na10,SI unit prefixes,deca,da,da,D,,,,
 tmp-id,na11,SI unit prefixes,deci,d,d,D,,,,
 tmp-id,na12,SI unit prefixes,centi,c,c,C,,,,
 tmp-id,na13,SI unit prefixes,milli,m,m,M,,,,
-tmp-id,na14,SI unit prefixes,micro,µ,u,U,,,,
+tmp-id,na14,SI unit prefixes,micro,μ,u,U,,,,
 tmp-id,na15,SI unit prefixes,nano,n,n,N,,,,
 tmp-id,na16,SI unit prefixes,pico,p,p,P,,,,
 tmp-id,na17,SI unit prefixes,femto,f,f,F,,,,
