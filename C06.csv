@@ -27,7 +27,7 @@ tmp-id,071,Derived SI units with special names,lux,lx,lx,LX,cd sr m^-2,,,Operati
 tmp-id,080,Derived SI units with special names,becquerel,Bq,Bq,BQ,s^-1,,,Operational
 tmp-id,081,Derived SI units with special names,gray,Gy,Gy,GY,m^2 s^-2,,,Operational
 tmp-id,082,Derived SI units with special names,sievert,Sv,Sv,SV,m^2 s^-2,,,Operational
-tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),°,deg,DEG,,(see Note 4),10,Operational
+tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),°,degree,DEG,,(see Note 4),10,Operational
 tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),′,',MNT,,(see Note 10),27,Operational
 tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),″,"""",SEC,,(see Note 10),27,Operational
 tmp-id,120,"Other, non-SI, units recognized by CGPM",litre,L,L,L,,,,Operational
@@ -48,8 +48,8 @@ tmp-id,231,Other units,year,a,a,A,,,,Operational
 tmp-id,300,Other units,per cent,%,%,PERCENT,,,,Operational
 tmp-id,301,Other units,parts per thousand,‰,permil,PERTHOU,,,,Operational
 tmp-id,310,Other units,eighths of cloud,okta,okta,OKTA,,,,Operational
-tmp-id,320,Other units,degrees true,°,deg,DEG,,,,Operational
-tmp-id,321,Other units,degrees per second,degree/s,deg/s,DEG/S,,,,Operational
+tmp-id,320,Other units,degrees true,°,degree,DEG,,,,Operational
+tmp-id,321,Other units,degrees per second,degree/s,degree/s,DEG/S,,,,Operational
 tmp-id,350,Other units,degrees Celsius,°C,C,C,,(see Note 8),13,Operational
 tmp-id,351,Other units,degrees Celsius per metre,°C/m,C/m,C/M,,,,Operational
 tmp-id,352,Other units,degrees Celsius per 100 metres,°C/(100 m),C/(100 m),C/100 M,,,,Operational
@@ -131,10 +131,10 @@ tmp-id,813,Other units,watts per square metre per steradian centimetre,W m^-2 sr
 tmp-id,814,Other units,watts per square metre per steradian metre,W m^-2 sr^-1 m,W m-2 sr-1 m,,,,,Operational
 tmp-id,815,Other units,watts per cubic metre per steradian,W m^-3 sr^-1,W m-3 sr-1,,,,,Operational
 tmp-id,820,Other units,siemens per metre,S m^-1,S/m,,,,,Operational
-tmp-id,825,Other units,square degrees,degrees^2,deg2,,,,,Operational
+tmp-id,825,Other units,square degrees,degree^2,degree2,,,,,Operational
 tmp-id,830,Other units,becquerel seconds per cubic metre,Bq s m^-3,Bq s m-3,,,,,Operational
 tmp-id,835,Other units,decibels per metre,dB m^-1,dB/m,,,(see Note 6),17,Operational
-tmp-id,836,Other units,decibels per degree,dB degree^-1,dB/deg,,,(see Note 6),17,Operational
+tmp-id,836,Other units,decibels per degree,dB degree^-1,dB/degree,,,(see Note 6),17,Operational
 tmp-id,841,Other units,pH unit,pH_unit,pH_unit,,,,,Operational
 tmp-id,842,Other units,N units,N_units,N_units,,,,,Operational
 tmp-id,843,Other units,Nephelometric turbidity units,NTU,NTU,,,,,Operational
