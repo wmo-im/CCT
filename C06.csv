@@ -16,7 +16,7 @@ tmp-id,034,Derived SI units with special names,watt,W,W,W,kg m^2 s^-3,,,Operatio
 tmp-id,035,Derived SI units with special names,coulomb,C,C,C,A s,,,Operational
 tmp-id,036,Derived SI units with special names,volt,V,V,V,kg m^2 s^-3 A^-1,,,Operational
 tmp-id,037,Derived SI units with special names,farad,F,F,F,kg^-1 m^-2 s^4 A^2,,,Operational
-tmp-id,038,Derived SI units with special names,ohm,Ω,Ohm,OHM,kg m^2 s^-3 A^-2,,,Operational
+tmp-id,038,Derived SI units with special names,ohm,Ω,ohm,OHM,kg m^2 s^-3 A^-2,,,Operational
 tmp-id,039,Derived SI units with special names,siemens,S,S,SIE,kg^-1 m^-2 s^3 A^2,,,Operational
 tmp-id,040,Derived SI units with special names,weber,Wb,Wb,WB,kg m^2 s^-2 A^-1,,,Operational
 tmp-id,041,Derived SI units with special names,tesla,T,T,T,kg s^-2 A^-1,,,Operational
@@ -30,7 +30,7 @@ tmp-id,082,Derived SI units with special names,sievert,Sv,Sv,SV,m^2 s^-2,,,Opera
 tmp-id,110,"Other, non-SI, units recognized by CGPM",degree (angle),°,deg,DEG,,(see Note 4),10,Operational
 tmp-id,111,"Other, non-SI, units recognized by CGPM",minute (angle),′,',MNT,,(see Note 10),27,Operational
 tmp-id,112,"Other, non-SI, units recognized by CGPM",second (angle),″,"""",SEC,,(see Note 10),27,Operational
-tmp-id,120,"Other, non-SI, units recognized by CGPM",litre,l or L,l or L,L,,,,Operational
+tmp-id,120,"Other, non-SI, units recognized by CGPM",litre,L,L,L,,,,Operational
 tmp-id,130,"Other, non-SI, units recognized by CGPM",minute (time),min,min,MIN,,,,Operational
 tmp-id,131,"Other, non-SI, units recognized by CGPM",hour,h,h,HR,,,,Operational
 tmp-id,132,"Other, non-SI, units recognized by CGPM",day,d,d,D,,,,Operational
@@ -43,10 +43,10 @@ tmp-id,220,"Other, non-SI, units recognized by CGPM",hectare,ha,ha,HAR,,,,Operat
 tmp-id,171,Other units,parsec,pc,pc,PRS,,(see Note 7),21,Operational
 tmp-id,200,Other units,nautical mile, ,,,,,,Operational
 tmp-id,201,Other units,knot,kt,kt,KT,,,,Operational
-tmp-id,230,Other units,week, ,,,,,,Operational
+tmp-id,230,Other units,week,week,week,,,,,Operational
 tmp-id,231,Other units,year,a,a,A,,,,Operational
 tmp-id,300,Other units,per cent,%,%,PERCENT,,,,Operational
-tmp-id,301,Other units,parts per thousand,‰,0/00,PERTHOU,,,,Operational
+tmp-id,301,Other units,parts per thousand,‰,permil,PERTHOU,,,,Operational
 tmp-id,310,Other units,eighths of cloud,okta,okta,OKTA,,,,Operational
 tmp-id,320,Other units,degrees true,°,deg,DEG,,,,Operational
 tmp-id,321,Other units,degrees per second,degree/s,deg/s,DEG/S,,,,Operational
@@ -93,7 +93,7 @@ tmp-id,740,Other units,kilometre,km,km,KM,,,,Operational
 tmp-id,741,Other units,kilometres per hour,km h^-1,km/h,KM/HR,,,,Operational
 tmp-id,742,Other units,kilometres per day,km/d,km/d,KM/D,,,,Operational
 tmp-id,743,Other units,per metre,m^-1,m-1,/M,,,,Operational
-tmp-id,750,Other units,becquerels per litre,Bq l^-1,Bq/l,BQ/L,,,,Operational
+tmp-id,750,Other units,becquerels per litre,Bq L^-1,Bq/L,BQ/L,,,,Operational
 tmp-id,751,Other units,becquerels per square metre,Bq m^-2,Bq m-2,BQ/M2,,,,Operational
 tmp-id,752,Other units,becquerels per cubic metre,Bq m^-3,Bq m-3,BQ/M3,,,,Operational
 tmp-id,753,Other units,millisievert,mSv,mSv,MSV,,,,Operational
@@ -135,10 +135,10 @@ tmp-id,825,Other units,square degrees,degrees^2,deg2,,,,,Operational
 tmp-id,830,Other units,becquerel seconds per cubic metre,Bq s m^-3,Bq s m-3,,,,,Operational
 tmp-id,835,Other units,decibels per metre,dB m^-1,dB/m,,,(see Note 6),17,Operational
 tmp-id,836,Other units,decibels per degree,dB degree^-1,dB/deg,,,(see Note 6),17,Operational
-tmp-id,841,Other units,pH unit,pH unit,pH unit,,,,,Operational
-tmp-id,842,Other units,N units,N units,N units,,,,,Operational
-tmp-id,843,Other units,Nephelometric turbidity units,NTU,,,,,,Operational
-tmp-id,844,Other units,Total electron content unit,TECU,,,10^16 Electrons m^-2,,,
+tmp-id,841,Other units,pH unit,pH_unit,pH_unit,,,,,Operational
+tmp-id,842,Other units,N units,N_units,N_units,,,,,Operational
+tmp-id,843,Other units,Nephelometric turbidity units,NTU,NTU,,,,,Operational
+tmp-id,844,Other units,Total electron content unit,TECU,TECU,,10^16 Electrons m^-2,,,
 tmp-id,845,Other units,per kelvin,K^-1,K-1,,,,,
 tmp-id,846,Other units,square kelvin,K^2,K2,,,,,
 tmp-id,847,Other units,logarithm square metre per square metre,log(m^2 m^-2),log(m2 m-2),,,,,
