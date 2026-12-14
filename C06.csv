@@ -55,7 +55,7 @@ tmp-id,351,Other units,degrees Celsius per metre,°C/m,C/m,C/M,,,,Operational
 tmp-id,352,Other units,degrees Celsius per 100 metres,°C/(100 m),C/(100 m),C/100 M,,,,Operational
 tmp-id,360,Other units,Dobson Unit,DU,DU,DU,,(see Note 9),4,Operational
 tmp-id,430,Other units,month,mon,mon,MON,,,,Operational
-tmp-id,441,Other units,per second (same as hertz),s^-1,/s,/S,,,,Operational
+tmp-id,441,Other units,per second (same as hertz),s^-1,s-1,/S,,,,Operational
 tmp-id,442,Other units,per second squared,s^-2,s-2,,,,,Operational
 tmp-id,501,Other units,knots per 1000 metres,kt/(1000 m),kt/km,KT/KM,,,,Operational
 tmp-id,510,Other units,foot,ft,ft,FT,,,,Operational
