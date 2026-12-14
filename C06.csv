@@ -107,8 +107,8 @@ tmp-id,766,Other units,cubic metres per second,m^3 s^-1,m3/s,,,,,Operational
 tmp-id,767,Other units,cubic metres per cubic metre,m^3 m^-3,m3 m-3,,,,,Operational
 tmp-id,768,Other units,metres to the fourth power,m^4,m4,,,,,Operational
 tmp-id,769,Other units,metres to the two thirds power per second,m^(2/3) s^-1,m(2/3) s-1,,,,,Operational
-tmp-id,772,Other units,logarithm per metre,log (m^-1),log (m-1),,,,,Operational
-tmp-id,773,Other units,logarithm per square metre,log (m^-2),log (m-2),,,,,Operational
+tmp-id,772,Other units,logarithm per metre,log(m^-1),log(m-1),,,,,Operational
+tmp-id,773,Other units,logarithm per square metre,log(m^-2),log(m-2),,,,,Operational
 tmp-id,775,Other units,kilograms per metre,kg m^-1,kg/m,,,,,Operational
 tmp-id,776,Other units,kilograms per square metre per second,kg m^-2 s^-1,kg m-2 s-1,,,,,Operational
 tmp-id,777,Other units,kilograms per cubic metre,kg m^-3,kg m-3,,,,,Operational
