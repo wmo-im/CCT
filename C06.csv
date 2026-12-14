@@ -8,7 +8,7 @@ tmp-id,006,Base SI units,mole,mol,mol,MOL,,,,Operational
 tmp-id,007,Base SI units,candela,cd,cd,CD,,,,Operational
 tmp-id,021,Derived SI units with special names,radian,rad,rad,RAD,,(see Note 1),19,Operational
 tmp-id,022,Derived SI units with special names,steradian,sr,sr,SR,,,,Operational
-tmp-id,030,Derived SI units with special names,hertz,Hz,Hz,HZ,s-^1,(see Note 1),19,Operational
+tmp-id,030,Derived SI units with special names,hertz,Hz,Hz,HZ,s^-1,(see Note 1),19,Operational
 tmp-id,031,Derived SI units with special names,newton,N,N,N,kg m s^-2,,,Operational
 tmp-id,032,Derived SI units with special names,pascal,Pa,Pa,PAL,kg m^-1 s^-2,,,Operational
 tmp-id,033,Derived SI units with special names,joule,J,J,J,kg m^2 s^-2,,,Operational
@@ -37,7 +37,7 @@ tmp-id,132,"Other, non-SI, units recognized by CGPM",day,d,d,D,,,,Operational
 tmp-id,150,"Other, non-SI, units recognized by CGPM",tonne,t,t,TNE,,,,Operational
 tmp-id,160,"Other, non-SI, units recognized by CGPM",electron volt,eV,eV,EV,,,,Operational
 tmp-id,161,"Other, non-SI, units recognized by CGPM",atomic mass unit,u,u,U,,(see Note 11),28,Operational
-tmp-id,170,"Other, non-SI, units recognized by CGPM",astronomic unit,AU,AU,ASU,,,,Operational
+tmp-id,170,"Other, non-SI, units recognized by CGPM",astronomical unit,au,au,ASU,,,,Operational
 tmp-id,210,"Other, non-SI, units recognized by CGPM",decibel,dB,dB,DB,,(see Note 6),17,Operational
 tmp-id,220,"Other, non-SI, units recognized by CGPM",hectare,ha,ha,HAR,,,,Operational
 tmp-id,171,Other units,parsec,pc,pc,PRS,,(see Note 7),21,Operational
@@ -77,7 +77,7 @@ tmp-id,624,Other units,kilograms per square metre,kg m^-2,kg m-2,,,,,Operational
 tmp-id,630,Other units,acceleration due to gravity,g,g,,,,,Operational
 tmp-id,631,Other units,geopotential metre,gpm,gpm,,,,,Operational
 tmp-id,710,Other units,millimetre,mm,mm,MM,,,,Operational
-tmp-id,711,Other units,millimetres per seconds,mm s^-1,mm/s,MM/S,,,,Operational
+tmp-id,711,Other units,millimetres per second,mm s^-1,mm/s,MM/S,,,,Operational
 tmp-id,712,Other units,millimetres per hour,mm h^-1,mm/h,MM/HR,,,,Operational
 tmp-id,713,Other units,millimetres to the sixth power per cubic metre,mm^6 m^-3,mm6 m-3,,,,,Operational
 tmp-id,715,Other units,centimetre,cm,cm,CM,,,,Operational
@@ -109,7 +109,7 @@ tmp-id,768,Other units,metres to the fourth power,m^4,m4,,,,,Operational
 tmp-id,769,Other units,metres to the two thirds power per second,m^2/3 s^-1,m2/3 s-1,,,,,Operational
 tmp-id,772,Other units,logarithm per metre,log (m^-1),log (m-1),,,,,Operational
 tmp-id,773,Other units,logarithm per square metre,log (m^-2),log (m-2),,,,,Operational
-tmp-id,775,Other units,kilograms per metre,km m^-1,kg/m,,,,,Operational
+tmp-id,775,Other units,kilograms per metre,kg m^-1,kg/m,,,,,Operational
 tmp-id,776,Other units,kilograms per square metre per second,kg m^-2 s^-1,kg m-2 s-1,,,,,Operational
 tmp-id,777,Other units,kilograms per cubic metre,kg m^-3,kg m-3,,,,,Operational
 tmp-id,778,Other units,per square kilogram per second,kg^-2 s^-1,kg-2 s-1,,,,,Operational
@@ -117,7 +117,7 @@ tmp-id,779,Other units,seconds per metre,s m^-1,s/m,,,,,Operational
 tmp-id,785,Other units,kelvin metres per second,K m s^-1,K m s-1,,,,,Operational
 tmp-id,786,Other units,kelvins per metre,K m^-1,K/m,,,,,Operational
 tmp-id,787,Other units,kelvin square metres per kilogram per second,K m^2 kg^-1 s^-1,K m2 kg-1 s-1,,,,,Operational
-tmp-id,788,Other units,moles per mole, mol mol^-1,mol/mol,,,,,Operational
+tmp-id,788,Other units,moles per mole,mol mol^-1,mol/mol,,,,,Operational
 tmp-id,790,Other units,radians per metre,rad m^-1,rad/m,,,,,Operational
 tmp-id,795,Other units,newtons per square metre,N m^-2,N m-2,,,,,Operational
 tmp-id,800,Other units,pascals per second,Pa s^-1,Pa/s,,,,,Operational
