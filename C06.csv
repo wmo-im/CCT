@@ -61,8 +61,8 @@ tmp-id,501,Other units,knots per 1000 metres,kt/1000 m,kt/km,KT/KM,,,,Operationa
 tmp-id,510,Other units,foot,ft,ft,FT,,,,Operational
 tmp-id,511,Other units,inch,in,in,IN,,,,
 tmp-id,520,Other units,decipascals per second (microbar per second),dPa s^-1,dPa/s,DPAL/S,,,,Operational
-tmp-id,521,Other units,centibars per second,cb s^-1,cb/s,CB/S,,,,Operational
-tmp-id,522,Other units,centibars per 12 hours,cb/12 h,cb/12 h,CB/12 HR,,,,Operational
+tmp-id,521,Other units,centibars per second,cbar s^-1,cbar/s,CB/S,,,,Operational
+tmp-id,522,Other units,centibars per 12 hours,cbar/12 h,cbar/12 h,CB/12 HR,,,,Operational
 tmp-id,523,Other units,dekapascal,daPa,daPa,DAPAL,,,,Operational
 tmp-id,530,Other units,hectopascal,hPa,hPa,HPAL,,,,Operational
 tmp-id,531,Other units,hectopascals per second,hPa s^-1,hPa/s,HPAL/S,,,,Operational
