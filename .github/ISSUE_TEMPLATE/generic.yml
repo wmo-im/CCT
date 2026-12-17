@@ -14,4 +14,3 @@ body:
       label: Requestor
       description: Name (affiliation) and contact details. 
       placeholder: Enter requestor details.
-      value: ""
