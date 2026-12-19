@@ -2727,7 +2727,7 @@
   <C14>
     <CodeFigure>30315</CodeFigure>
     <Meaning_en>Iodine 130 elementary gaseous</Meaning_en>
-    <ChemicalFormula>I-130e</ChemicalFormula>
+    <ChemicalFormula>I-130g</ChemicalFormula>
     <Status>Operational</Status>
   </C14>
   <C14>
@@ -3034,34 +3034,280 @@
     <CodeFigure>30366</CodeFigure>
     <Meaning_en>Indium 117</Meaning_en>
     <ChemicalFormula>In-117</ChemicalFormula>
-    <Status>Extension</Status>
+    <Status>Operational</Status>
   </C14>
   <C14>
     <CodeFigure>30367</CodeFigure>
     <Meaning_en>Lead 203</Meaning_en>
     <ChemicalFormula>Pb-203</ChemicalFormula>
-    <Status>Extension</Status>
+    <Status>Operational</Status>
   </C14>
   <C14>
     <CodeFigure>30368</CodeFigure>
     <Meaning_en>Sodium 24</Meaning_en>
     <ChemicalFormula>Na-24</ChemicalFormula>
-    <Status>Extension</Status>
+    <Status>Operational</Status>
   </C14>
   <C14>
     <CodeFigure>30369</CodeFigure>
     <Meaning_en>Ruthenium 107</Meaning_en>
     <ChemicalFormula>Ru-107</ChemicalFormula>
-    <Status>Extension</Status>
+    <Status>Operational</Status>
   </C14>
   <C14>
     <CodeFigure>30370</CodeFigure>
     <Meaning_en>Uranium 239</Meaning_en>
     <ChemicalFormula>U-239</ChemicalFormula>
-    <Status>Extension</Status>
+    <Status>Operational</Status>
   </C14>
   <C14>
-    <CodeFigure>30371-39999</CodeFigure>
+    <CodeFigure>30371</CodeFigure>
+    <Meaning_en>Iodine 120</Meaning_en>
+    <ChemicalFormula>I-120</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30372</CodeFigure>
+    <Meaning_en>Iodine 120 aerosol</Meaning_en>
+    <ChemicalFormula>I-120a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30373</CodeFigure>
+    <Meaning_en>Iodine 120 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-120g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30374</CodeFigure>
+    <Meaning_en>Iodine 120 organic bounded</Meaning_en>
+    <ChemicalFormula>I-120o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30375</CodeFigure>
+    <Meaning_en>Iodine 121</Meaning_en>
+    <ChemicalFormula>I-121</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30376</CodeFigure>
+    <Meaning_en>Iodine 121 aerosol</Meaning_en>
+    <ChemicalFormula>I-121a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30377</CodeFigure>
+    <Meaning_en>Iodine 121 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-121g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30378</CodeFigure>
+    <Meaning_en>Iodine 121 organic bounded</Meaning_en>
+    <ChemicalFormula>I-121o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30379</CodeFigure>
+    <Meaning_en>Iodine 122</Meaning_en>
+    <ChemicalFormula>I-122</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30380</CodeFigure>
+    <Meaning_en>Iodine 122 aerosol</Meaning_en>
+    <ChemicalFormula>I-122a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30381</CodeFigure>
+    <Meaning_en>Iodine 122 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-122g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30382</CodeFigure>
+    <Meaning_en>Iodine 122 organic bounded</Meaning_en>
+    <ChemicalFormula>I-122o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30383</CodeFigure>
+    <Meaning_en>Iodine 123 aerosol</Meaning_en>
+    <ChemicalFormula>I-123a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30384</CodeFigure>
+    <Meaning_en>Iodine 123 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-123g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30385</CodeFigure>
+    <Meaning_en>Iodine 123 organic bounded</Meaning_en>
+    <ChemicalFormula>I-123o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30386</CodeFigure>
+    <Meaning_en>Iodine 124 aerosol</Meaning_en>
+    <ChemicalFormula>I-124a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30387</CodeFigure>
+    <Meaning_en>Iodine 124 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-124g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30388</CodeFigure>
+    <Meaning_en>Iodine 124 organic bounded</Meaning_en>
+    <ChemicalFormula>I-124o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30389</CodeFigure>
+    <Meaning_en>Iodine 125 aerosol</Meaning_en>
+    <ChemicalFormula>I-125a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30390</CodeFigure>
+    <Meaning_en>Iodine 125 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-125g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30391</CodeFigure>
+    <Meaning_en>Iodine 125 organic bounded</Meaning_en>
+    <ChemicalFormula>I-125o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30392</CodeFigure>
+    <Meaning_en>Iodine 126 aerosol</Meaning_en>
+    <ChemicalFormula>I-126a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30393</CodeFigure>
+    <Meaning_en>Iodine 126 elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-126g</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30394</CodeFigure>
+    <Meaning_en>Iodine 126 organic bounded</Meaning_en>
+    <ChemicalFormula>I-126o</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30395</CodeFigure>
+    <Meaning_en>Iodine 129 aerosol</Meaning_en>
+    <ChemicalFormula>I-129a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30396</CodeFigure>
+    <Meaning_en>Iodine 130</Meaning_en>
+    <ChemicalFormula>I-130</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30397</CodeFigure>
+    <Meaning_en>Iodine 130 metastable</Meaning_en>
+    <ChemicalFormula>I-130m</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30398</CodeFigure>
+    <Meaning_en>Iodine 130 metastable aerosol</Meaning_en>
+    <ChemicalFormula>I-130ma</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30399</CodeFigure>
+    <Meaning_en>Iodine 130 metastable elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-130mg</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30400</CodeFigure>
+    <Meaning_en>Iodine 130 metastable organic bounded</Meaning_en>
+    <ChemicalFormula>I-130mo</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30401</CodeFigure>
+    <Meaning_en>Iodine 132 metastable aerosol</Meaning_en>
+    <ChemicalFormula>I-132ma</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30402</CodeFigure>
+    <Meaning_en>Iodine 132 metastable elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-132mg</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30403</CodeFigure>
+    <Meaning_en>Iodine 132 metastable organic bounded</Meaning_en>
+    <ChemicalFormula>I-132mo</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30404</CodeFigure>
+    <Meaning_en>Iodine 133 metastable</Meaning_en>
+    <ChemicalFormula>I-133m</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30405</CodeFigure>
+    <Meaning_en>Iodine 133 metastable aerosol</Meaning_en>
+    <ChemicalFormula>I-133ma</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30406</CodeFigure>
+    <Meaning_en>Iodine 133 metastable elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-133mg</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30407</CodeFigure>
+    <Meaning_en>Iodine 133 metastable organic bounded</Meaning_en>
+    <ChemicalFormula>I-133mo</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30408</CodeFigure>
+    <Meaning_en>Iodine 134 aerosol</Meaning_en>
+    <ChemicalFormula>I-134a</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30409</CodeFigure>
+    <Meaning_en>Iodine 134 metastable aerosol</Meaning_en>
+    <ChemicalFormula>I-134ma</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30410</CodeFigure>
+    <Meaning_en>Iodine 134 metastable elementary gaseous</Meaning_en>
+    <ChemicalFormula>I-134mg</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30411</CodeFigure>
+    <Meaning_en>Iodine 134 metastable organic bounded</Meaning_en>
+    <ChemicalFormula>I-134mo</ChemicalFormula>
+    <Status>Operational</Status>
+  </C14>
+  <C14>
+    <CodeFigure>30412-39999</CodeFigure>
     <Meaning_en>Reserved</Meaning_en>
     <ChemicalFormula/>
     <Status>Operational</Status>
