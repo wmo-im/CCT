@@ -115,7 +115,7 @@
     <conventional>Hz</conventional>
     <IA5-ASCII>Hz</IA5-ASCII>
     <ITA2>HZ</ITA2>
-    <SIDefinition>s-^1</SIDefinition>
+    <SIDefinition>s^-1</SIDefinition>
     <Note>(see Note 1)</Note>
     <NoteID>19</NoteID>
     <Status>Operational</Status>
@@ -208,8 +208,8 @@
     <CodeFigure>038</CodeFigure>
     <UnitType>Derived SI units with special names</UnitType>
     <Meaning>ohm</Meaning>
-    <conventional>Ω</conventional>
-    <IA5-ASCII>Ohm</IA5-ASCII>
+    <conventional>Ω</conventional>
+    <IA5-ASCII>ohm</IA5-ASCII>
     <ITA2>OHM</ITA2>
     <SIDefinition>kg m^2 s^-3 A^-2</SIDefinition>
     <Note/>
@@ -268,7 +268,7 @@
     <CodeFigure>060</CodeFigure>
     <UnitType>Derived SI units with special names</UnitType>
     <Meaning>degree Celsius</Meaning>
-    <conventional>˚C</conventional>
+    <conventional>°C</conventional>
     <IA5-ASCII>Cel</IA5-ASCII>
     <ITA2>CEL</ITA2>
     <SIDefinition>K+273.15</SIDefinition>
@@ -340,8 +340,8 @@
     <CodeFigure>110</CodeFigure>
     <UnitType>Other, non-SI, units recognized by CGPM</UnitType>
     <Meaning>degree (angle)</Meaning>
-    <conventional>˚</conventional>
-    <IA5-ASCII>deg</IA5-ASCII>
+    <conventional>°</conventional>
+    <IA5-ASCII>degree</IA5-ASCII>
     <ITA2>DEG</ITA2>
     <SIDefinition/>
     <Note>(see Note 4)</Note>
@@ -352,7 +352,7 @@
     <CodeFigure>111</CodeFigure>
     <UnitType>Other, non-SI, units recognized by CGPM</UnitType>
     <Meaning>minute (angle)</Meaning>
-    <conventional>'</conventional>
+    <conventional>′</conventional>
     <IA5-ASCII>'</IA5-ASCII>
     <ITA2>MNT</ITA2>
     <SIDefinition/>
@@ -364,7 +364,7 @@
     <CodeFigure>112</CodeFigure>
     <UnitType>Other, non-SI, units recognized by CGPM</UnitType>
     <Meaning>second (angle)</Meaning>
-    <conventional>"</conventional>
+    <conventional>″</conventional>
     <IA5-ASCII>"</IA5-ASCII>
     <ITA2>SEC</ITA2>
     <SIDefinition/>
@@ -376,8 +376,8 @@
     <CodeFigure>120</CodeFigure>
     <UnitType>Other, non-SI, units recognized by CGPM</UnitType>
     <Meaning>litre</Meaning>
-    <conventional>l or L</conventional>
-    <IA5-ASCII>l or L</IA5-ASCII>
+    <conventional>L</conventional>
+    <IA5-ASCII>L</IA5-ASCII>
     <ITA2>L</ITA2>
     <SIDefinition/>
     <Note/>
@@ -459,9 +459,9 @@
   <C06>
     <CodeFigure>170</CodeFigure>
     <UnitType>Other, non-SI, units recognized by CGPM</UnitType>
-    <Meaning>astronomic unit</Meaning>
-    <conventional>AU</conventional>
-    <IA5-ASCII>AU</IA5-ASCII>
+    <Meaning>astronomical unit</Meaning>
+    <conventional>au</conventional>
+    <IA5-ASCII>au</IA5-ASCII>
     <ITA2>ASU</ITA2>
     <SIDefinition/>
     <Note/>
@@ -532,8 +532,8 @@
     <CodeFigure>230</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>week</Meaning>
-    <conventional> </conventional>
-    <IA5-ASCII/>
+    <conventional>week</conventional>
+    <IA5-ASCII>week</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -569,7 +569,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>parts per thousand</Meaning>
     <conventional>‰</conventional>
-    <IA5-ASCII>0/00</IA5-ASCII>
+    <IA5-ASCII>permil</IA5-ASCII>
     <ITA2>PERTHOU</ITA2>
     <SIDefinition/>
     <Note/>
@@ -592,8 +592,8 @@
     <CodeFigure>320</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>degrees true</Meaning>
-    <conventional>˚</conventional>
-    <IA5-ASCII>deg</IA5-ASCII>
+    <conventional>°</conventional>
+    <IA5-ASCII>degree</IA5-ASCII>
     <ITA2>DEG</ITA2>
     <SIDefinition/>
     <Note/>
@@ -605,7 +605,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>degrees per second</Meaning>
     <conventional>degree/s</conventional>
-    <IA5-ASCII>deg/s</IA5-ASCII>
+    <IA5-ASCII>degree/s</IA5-ASCII>
     <ITA2>DEG/S</ITA2>
     <SIDefinition/>
     <Note/>
@@ -616,7 +616,7 @@
     <CodeFigure>350</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>degrees Celsius</Meaning>
-    <conventional>˚C</conventional>
+    <conventional>°C</conventional>
     <IA5-ASCII>C</IA5-ASCII>
     <ITA2>C</ITA2>
     <SIDefinition/>
@@ -628,7 +628,7 @@
     <CodeFigure>351</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>degrees Celsius per metre</Meaning>
-    <conventional>˚C/m</conventional>
+    <conventional>°C/m</conventional>
     <IA5-ASCII>C/m</IA5-ASCII>
     <ITA2>C/M</ITA2>
     <SIDefinition/>
@@ -640,8 +640,8 @@
     <CodeFigure>352</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>degrees Celsius per 100 metres</Meaning>
-    <conventional>˚C/100 m</conventional>
-    <IA5-ASCII>C/100 m</IA5-ASCII>
+    <conventional>°C/(100 m)</conventional>
+    <IA5-ASCII>C/(100 m)</IA5-ASCII>
     <ITA2>C/100 M</ITA2>
     <SIDefinition/>
     <Note/>
@@ -677,7 +677,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>per second (same as hertz)</Meaning>
     <conventional>s^-1</conventional>
-    <IA5-ASCII>/s</IA5-ASCII>
+    <IA5-ASCII>s-1</IA5-ASCII>
     <ITA2>/S</ITA2>
     <SIDefinition/>
     <Note/>
@@ -700,7 +700,7 @@
     <CodeFigure>501</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>knots per 1000 metres</Meaning>
-    <conventional>kt/1000 m</conventional>
+    <conventional>kt/(1000 m)</conventional>
     <IA5-ASCII>kt/km</IA5-ASCII>
     <ITA2>KT/KM</ITA2>
     <SIDefinition/>
@@ -748,8 +748,8 @@
     <CodeFigure>521</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>centibars per second</Meaning>
-    <conventional>cb s^-1</conventional>
-    <IA5-ASCII>cb/s</IA5-ASCII>
+    <conventional>cbar s^-1</conventional>
+    <IA5-ASCII>cbar/s</IA5-ASCII>
     <ITA2>CB/S</ITA2>
     <SIDefinition/>
     <Note/>
@@ -760,8 +760,8 @@
     <CodeFigure>522</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>centibars per 12 hours</Meaning>
-    <conventional>cb/12 h</conventional>
-    <IA5-ASCII>cb/12 h</IA5-ASCII>
+    <conventional>cbar/(12 h)</conventional>
+    <IA5-ASCII>cbar/(12 h)</IA5-ASCII>
     <ITA2>CB/12 HR</ITA2>
     <SIDefinition/>
     <Note/>
@@ -820,8 +820,8 @@
     <CodeFigure>533</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>hectopascals per 3 hours</Meaning>
-    <conventional>hPa/3 h</conventional>
-    <IA5-ASCII>hPa/3 h</IA5-ASCII>
+    <conventional>hPa/(3 h)</conventional>
+    <IA5-ASCII>hPa/(3 h)</IA5-ASCII>
     <ITA2>HPAL/3 HR</ITA2>
     <SIDefinition/>
     <Note/>
@@ -939,7 +939,7 @@
   <C06>
     <CodeFigure>711</CodeFigure>
     <UnitType>Other units</UnitType>
-    <Meaning>millimetres per seconds</Meaning>
+    <Meaning>millimetres per second</Meaning>
     <conventional>mm s^-1</conventional>
     <IA5-ASCII>mm/s</IA5-ASCII>
     <ITA2>MM/S</ITA2>
@@ -1048,7 +1048,7 @@
     <CodeFigure>733</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>metres per second per 1000 metres</Meaning>
-    <conventional>m s^-1/1000 m</conventional>
+    <conventional>m s^-1/(1000 m)</conventional>
     <IA5-ASCII>m s-1/km</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
@@ -1132,8 +1132,8 @@
     <CodeFigure>750</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>becquerels per litre</Meaning>
-    <conventional>Bq l^-1</conventional>
-    <IA5-ASCII>Bq/l</IA5-ASCII>
+    <conventional>Bq L^-1</conventional>
+    <IA5-ASCII>Bq/L</IA5-ASCII>
     <ITA2>BQ/L</ITA2>
     <SIDefinition/>
     <Note/>
@@ -1288,8 +1288,8 @@
     <CodeFigure>769</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>metres to the two thirds power per second</Meaning>
-    <conventional>m^2/3 s^-1</conventional>
-    <IA5-ASCII>m2/3 s-1</IA5-ASCII>
+    <conventional>m^(2/3) s^-1</conventional>
+    <IA5-ASCII>m(2/3) s-1</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1300,8 +1300,8 @@
     <CodeFigure>772</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>logarithm per metre</Meaning>
-    <conventional>log (m^-1)</conventional>
-    <IA5-ASCII>log (m-1)</IA5-ASCII>
+    <conventional>log(m^-1)</conventional>
+    <IA5-ASCII>log(m-1)</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1312,8 +1312,8 @@
     <CodeFigure>773</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>logarithm per square metre</Meaning>
-    <conventional>log (m^-2)</conventional>
-    <IA5-ASCII>log (m-2)</IA5-ASCII>
+    <conventional>log(m^-2)</conventional>
+    <IA5-ASCII>log(m-2)</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1324,7 +1324,7 @@
     <CodeFigure>775</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>kilograms per metre</Meaning>
-    <conventional>km m^-1</conventional>
+    <conventional>kg m^-1</conventional>
     <IA5-ASCII>kg/m</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
@@ -1366,7 +1366,7 @@
     <SIDefinition/>
     <Note/>
     <NoteID/>
-    <Status>Operational</Status>
+    <Status>Deprecated</Status>
   </C06>
   <C06>
     <CodeFigure>779</CodeFigure>
@@ -1420,7 +1420,7 @@
     <CodeFigure>788</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>moles per mole</Meaning>
-    <conventional> mol mol^-1</conventional>
+    <conventional>mol mol^-1</conventional>
     <IA5-ASCII>mol/mol</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
@@ -1588,8 +1588,8 @@
     <CodeFigure>825</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>square degrees</Meaning>
-    <conventional>degrees^2</conventional>
-    <IA5-ASCII>deg2</IA5-ASCII>
+    <conventional>degree^2</conventional>
+    <IA5-ASCII>degree2</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1625,7 +1625,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>decibels per degree</Meaning>
     <conventional>dB degree^-1</conventional>
-    <IA5-ASCII>dB/deg</IA5-ASCII>
+    <IA5-ASCII>dB/degree</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note>(see Note 6)</Note>
@@ -1636,8 +1636,8 @@
     <CodeFigure>841</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>pH unit</Meaning>
-    <conventional>pH unit</conventional>
-    <IA5-ASCII>pH unit</IA5-ASCII>
+    <conventional>pH_unit</conventional>
+    <IA5-ASCII>pH_unit</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1648,8 +1648,8 @@
     <CodeFigure>842</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>N units</Meaning>
-    <conventional>N units</conventional>
-    <IA5-ASCII>N units</IA5-ASCII>
+    <conventional>N_units</conventional>
+    <IA5-ASCII>N_units</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1661,7 +1661,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>Nephelometric turbidity units</Meaning>
     <conventional>NTU</conventional>
-    <IA5-ASCII/>
+    <IA5-ASCII>NTU</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
     <Note/>
@@ -1673,7 +1673,7 @@
     <UnitType>Other units</UnitType>
     <Meaning>Total electron content unit</Meaning>
     <conventional>TECU</conventional>
-    <IA5-ASCII/>
+    <IA5-ASCII>TECU</IA5-ASCII>
     <ITA2/>
     <SIDefinition>10^16 Electrons m^-2</SIDefinition>
     <Note/>
@@ -1756,7 +1756,7 @@
     <CodeFigure>851</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>watts per square metre per steradian per micrometre</Meaning>
-    <conventional>W m^-2 sr^-1 um^-1</conventional>
+    <conventional>W m^-2 sr^-1 μm^-1</conventional>
     <IA5-ASCII>W m-2 sr-1 um-1</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
@@ -1852,7 +1852,7 @@
     <CodeFigure>859</CodeFigure>
     <UnitType>Other units</UnitType>
     <Meaning>micromoles per kilogram</Meaning>
-    <conventional>umol kg^-1</conventional>
+    <conventional>μmol kg^-1</conventional>
     <IA5-ASCII>umol kg-1</IA5-ASCII>
     <ITA2/>
     <SIDefinition/>
@@ -2092,7 +2092,7 @@
     <CodeFigure>na14</CodeFigure>
     <UnitType>SI unit prefixes</UnitType>
     <Meaning>micro</Meaning>
-    <conventional>µ</conventional>
+    <conventional>μ</conventional>
     <IA5-ASCII>u</IA5-ASCII>
     <ITA2>U</ITA2>
     <SIDefinition/>
